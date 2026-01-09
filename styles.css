@@ -1,0 +1,180 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: linen;
+}
+header {
+    background-color: rgb(309, 181, 181);
+    padding-top: 15px;
+    padding-bottom: 15px ;
+   
+}
+#logo {
+    /* color: red; */
+    font-size: 45px;
+    background-image: linear-gradient(black, orange, red);
+    background-clip: text;
+    color: transparent;
+    font-style: bold;
+    padding-left: 10px;
+     
+}
+ @font-face{
+            font-family: "caviar dream";
+            src: url("font/caviardream.ttf");
+ }
+.head {
+    color: black;
+    font-size: 40px;
+    text-align: center;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 50px;
+    flex-direction: row;
+    justify-content:center;
+  
+}
+nav ul a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 20px; 
+}
+nav ul li a:hover {
+    color: rgb(245, 51, 51);
+}
+nav {
+    background-color: rgb(300, 200, 189);
+    padding-bottom: 10px;
+    padding-top: 10px;
+}
+
+.alt-navbar {
+    background-color:aliceblue ;
+    display: flex;
+    justify-content: space-between ;
+    
+}
+
+main {
+    background-color:lightpink;
+    width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-bottom: 10px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.Tote {
+    line-height: 1.5;
+    background-color: rgb(249, 222, 226);
+    padding-right: 10px;
+    padding-left: 10px;
+    padding-top: 20px;
+   text-align: left;
+    
+}
+.article-grid {
+     display: grid;
+    grid-template-columns: 2fr 2fr;
+   padding-top: 10px;
+}
+.article-grid {
+  direction: rtl;
+ 
+}
+
+.article p {
+    margin-bottom: 10px;
+   
+}
+
+.article img {
+    width: 100%;
+
+}
+
+.about-img {
+        width: 350px;
+        height: 320px;
+        margin-top: 10px;
+        margin-bottom: 10px;
+        margin-left: 200px;
+        margin-right: auto;
+    }
+.product {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-column-gap: 20px;
+    grid-row-gap: 15px;
+}
+
+.product .general-product img {
+    width: 300px;  
+    height: 300px; 
+    margin-top: 10px; 
+   
+    margin-left: 10px;
+  
+}
+
+.general-product .title  {
+    font-size: 18px;
+    text-align: center;
+}
+ textarea {
+            width: 100%;
+            height: 80px;
+ }
+.lang {
+            width: 100%;
+            height: 45px;
+}
+    form{
+        padding-top: 15px;
+        padding-left: 15px;
+        padding-right: 15px;
+    }  
+    .my-btn {
+       display: flex;
+       justify-content: center;
+       gap: 15px;
+       
+       
+    }  
+       
+.site-footer {
+    background-color: lightpink;
+    text-align: center;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    margin-bottom: 10px;
+}
+.my-btn {
+       display:flex;
+       justify-content: center;   
+       
+    }
+    .btn{
+         background-color: rgb(250, 149, 223);
+         width: 150px;
+        margin-top: 15px;
+        margin-left: auto;
+        margin-right: auto;
+        padding: 5px 5px;
+        border-radius: 15px;
+        color: black;
+       font-size: 20px;
+       cursor: pointer;
+    }
+    
